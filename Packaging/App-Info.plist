@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleName</key>
+    <string>Kelvin</string>
+    <key>CFBundleDisplayName</key>
+    <string>Kelvin</string>
+    <key>CFBundleIdentifier</key>
+    <string>__APP_ID__</string>
+    <key>CFBundleExecutable</key>
+    <string>Kelvin</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>__VERSION__</string>
+    <key>CFBundleVersion</key>
+    <string>__BUILD__</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.video</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSHumanReadableCopyright</key>
+    <string>MIT License</string>
+    <key>NSCameraUsageDescription</key>
+    <string>Kelvin reads your camera so it can frame and adjust the picture, then send it to Kelvin Camera.</string>
+    <key>NSSystemExtensionUsageDescription</key>
+    <string>Kelvin Camera lets video apps use the picture you set up in Kelvin.</string>
+</dict>
+</plist>

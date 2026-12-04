@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Toolchain
+        run: swift --version
+      - name: Test
+        run: make test
+      - name: Build app bundle (ad-hoc signed)
+        run: make app
+      - name: Check bundle layout
+        run: |
+          test -x build/Kelvin.app/Contents/MacOS/Kelvin
+          test -x build/Kelvin.app/Contents/Library/SystemExtensions/com.willneve.kelvin.camera-extension.systemextension/Contents/MacOS/KelvinCameraExtension
+          build/Kelvin.app/Contents/MacOS/Kelvin --snapshot /tmp/chart.png --chart --zoom 2

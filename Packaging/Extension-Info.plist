@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleName</key>
+    <string>Kelvin Camera</string>
+    <key>CFBundleDisplayName</key>
+    <string>Kelvin Camera</string>
+    <key>CFBundleIdentifier</key>
+    <string>__EXT_ID__</string>
+    <key>CFBundleExecutable</key>
+    <string>KelvinCameraExtension</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundlePackageType</key>
+    <string>SYSX</string>
+    <key>CFBundleShortVersionString</key>
+    <string>__VERSION__</string>
+    <key>CFBundleVersion</key>
+    <string>__BUILD__</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>CMIOExtension</key>
+    <dict>
+        <!-- Must start with an app group the extension is entitled to, followed by a dot. -->
+        <key>CMIOExtensionMachServiceName</key>
+        <string>__APP_GROUP__.camera</string>
+    </dict>
+    <key>NSSystemExtensionUsageDescription</key>
+    <string>Kelvin Camera lets video apps use the picture you set up in Kelvin.</string>
+</dict>
+</plist>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<linearGradient id="dark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34373f"/><stop offset="1" stop-color="#17181d"/></linearGradient>
+<linearGradient id="light" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7f5ef"/><stop offset="1" stop-color="#dcd8ce"/></linearGradient>
+<linearGradient id="ramp" gradientUnits="userSpaceOnUse" x1="250.0" y1="774.0" x2="774.0" y2="250.0"><stop offset="0" stop-color="#2f8cff"/><stop offset="0.45" stop-color="#a4c8ff"/><stop offset="0.55" stop-color="#ffd09a"/><stop offset="1" stop-color="#ff8a1f"/></linearGradient>
+<clipPath id="inside"><circle cx="512.0" cy="512.0" r="262"/></clipPath>
+</defs>
+<rect x="100" y="100" width="824" height="824" rx="186" fill="url(#dark)"/>
+<g clip-path="url(#inside)" stroke="#f4f1ea" stroke-width="48" stroke-linecap="round" fill="none"><line x1="512.0" y1="388.0" x2="772.7" y2="538.5"/><line x1="619.4" y1="450.0" x2="619.4" y2="751.0"/><line x1="619.4" y1="574.0" x2="358.7" y2="724.5"/><line x1="512.0" y1="636.0" x2="251.3" y2="485.5"/><line x1="404.6" y1="574.0" x2="404.6" y2="273.0"/><line x1="404.6" y1="450.0" x2="665.3" y2="299.5"/></g>
+<circle cx="512.0" cy="512.0" r="262" fill="none" stroke="url(#ramp)" stroke-width="64"/>
+</svg>

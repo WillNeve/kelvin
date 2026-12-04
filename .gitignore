@@ -1,0 +1,15 @@
+# Build products
+.build/
+build/
+*.app/
+.swiftpm/
+
+# Signing material: never commit profiles or certificates
+*.provisionprofile
+*.p12
+*.cer
+
+# Icon design explorations
+Resources/IconOptions/
+
+.DS_Store

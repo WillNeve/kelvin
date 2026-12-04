@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Team-signed build. Camera extensions must be sandboxed, and their Mach service name must
+     sit under an app group they belong to. -->
+<plist version="1.0">
+<dict>
+    <key>com.apple.application-identifier</key>
+    <string>__TEAM_ID__.__EXT_ID__</string>
+    <key>com.apple.developer.team-identifier</key>
+    <string>__TEAM_ID__</string>
+    <key>com.apple.security.app-sandbox</key>
+    <true/>
+    <key>com.apple.security.application-groups</key>
+    <array>
+        <string>__APP_GROUP__</string>
+    </array>
+</dict>
+</plist>
